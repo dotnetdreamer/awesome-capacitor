@@ -243,6 +243,7 @@ Independents plugins are listed here.
 - [capacitor-app-attest](https://github.com/ludufre/capacitor-app-attest) - Apple Attest with Ionic Capacitor
 - [capacitor-live-activities](https://github.com/ludufre/capacitor-live-activities) - Capacitor plugin to use Live Activities on iOS 16.2+.
 - [capacitor-lottie-splash-screen](https://github.com/ludufre/capacitor-lottie-splash-screen) - Capacitor plugin to use Lottie animations as splash screen.
+- [capacitor-signalr](https://github.com/dotnetdreamer/capacitor-signalr) - Capacitor plugin for Microsoft SignalR realtime communication.
 
 
 ## Cordova plugins
